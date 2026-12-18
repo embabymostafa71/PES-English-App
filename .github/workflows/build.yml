@@ -23,9 +23,6 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Prepare web assets and Android project
         run: |
           npm install
@@ -45,4 +42,3 @@ jobs:
         with:
           name: PES-English-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
-
